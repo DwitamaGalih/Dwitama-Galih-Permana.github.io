@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Dwitama Galih Permana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="title">
+    <img src="photome.jpeg" alt="foto saya">
+    <h1>CURRICULUM VITAE</h1>
+    <h3>Dwitama Galih Permana</h3>
+    </div>
+    <div class="About">
+    <h1>Data Diri</h1>
+    <div class="data-container">
+        <div class="data-left">
+            <h3>Nama : Dwitama Galih Permana</h3>
+            <h3>Asal : Jakarta</h3>
+            <h3>No Telp : 08986070577</h3>
+            <h3>Gmail : galihdwitama22@gmail.com</h3>
+        </div>
+        <div class="data-right">
+            <h3>Social Media :</h3>
+            <ul>
+                <li>Instagram : @galiihprmnaa_</li>
+                <li>Twitter : @galihpermana_31</li>
+            </ul>
+        </div>
+    </div>
+    <div>
+        <h1>About Me</h1>
+        <p>Saya adalah mahasiswa S1 semester tiga jurusan Sistem Informasi di Universitas Telkom Jakarta dan merupakan anggota aktif Marketing Crew, di mana saya bertugas sebagai Service Crew. Dalam peran ini, saya terlibat dalam promosi kampus, komunikasi digital, dan menyediakan layanan informasi bagi calon mahasiswa. Pengalaman-pengalaman ini telah memperkuat kemampuan saya dalam berbicara di depan umum, manajemen waktu, dan pemasaran digital, sekaligus meningkatkan kemampuan adaptasi dan kerja sama tim saya.</p><br>
+    </div>
+    <div>
+        <h1>Pendidikan</h1>
+        <ul>
+            <li>SMAN 86 Jakarta - Kurikulum Merdeka : <b>2021-2024</b></li>
+            <li>Telkom University Kampus Jakarta - S1 Sistem Informasi : <b>2024-Now</b></li>
+        </ul>
+    </div>
+    <div>
+        <h1>Pengalaman</h1>
+        <ul>
+            <li><b>MARKETING CREW TELKOM UNIVERSITY KAMPUS JAKARTA</b></li>
+            <ul>
+                <li><b>Service Crew</b></li>
+                <p>Saya adalah bagian dari Service Crew di Telkom University Jakarta, yang bertanggung jawab untuk mempromosikan universitas melalui komunikasi langsung melalui obrolan. Dalam peran ini, saya memberikan informasi tentang penerimaan mahasiswa baru, program studi, dan layanan kampus secara interaktif kepada calon mahasiswa, sekaligus meningkatkan keterampilan saya dalam komunikasi tertulis dan layanan informasi yang efektif.</p>
+                <li><b>Talent</b></li>
+                <p>Saya adalah bagian dari Talent di Telkom University Jakarta, yang bertanggung jawab untuk mempromosikan universitas melalui video video yang kreatif dan inovatif</p>
+                <li><b>Event Planner</b></li>
+                <p>Sebagai tim dari Divisi Acara pada event Student Fair Marketing Crew Telkom University Kampus Jakarta, saya berkontribusi di dalam penyusunan tata layout event dan menyusun strategi agar event yang dilaksanakan dapat berjalan dengan lancar dan aman</p>
+                <li><b>Marketing Team</b></li>
+                <p>Saya adalah anggota Tim Pemasaran di Telkom University Jakarta, dengan pengalaman mendukung berbagai kegiatan promosi kampus. Peran saya meliputi kontribusi sebagai talent dalam konten promosi digital, serta berpartisipasi aktif dalam promosi offline seperti pameran mahasiswa, seleksi penerimaan mahasiswa baru, dan acara universitas lainnya.
+                Melalui pengalaman ini, saya telah mengembangkan kemampuan untuk berkomunikasi secara efektif dengan calon mahasiswa dan masyarakat luas, sekaligus mendapatkan pemahaman yang kuat tentang strategi promosi yang menciptakan kesan positif dan meningkatkan citra universitas.</p>
+            </ul>
+        </ul>
+    </div>
+    <div>
+        <h1>Softskill & Hardskill</h1>
+        <h2><i>Softskill</i></h2>
+        <ul>
+            <li>Public Speaking</li>
+            <li>Time Management</li>
+            <li>Communication</li>
+            <li>Leadership</li>
+            <li>Team Work</li>
+        </ul>
+        <h2><i>Hardskill</i></h2>
+        <ul>
+            <li>Canva</li>
+            <li>Figma</li>
+            <li>Microsoft Office</li>
+        </ul>
+    </div>
+</body>
+<footer>
+    <p>Cv Ini dibuat oleh Dwitama Galih Permana, 16 September 2025💗</p>
+</footer>
+</html>
